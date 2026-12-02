@@ -1,3 +1,5 @@
+> **Retired 2026-12-02.** Superseded by Athenaeum (semantic search over the real vault, used by Naradi as `search_vault`), Hindsight and Naradi's repo access. Kept for reference only; not maintained.
+
 # VaultMind // Local Knowledge Base RAG Companion
 
 A private, entirely offline Retrieval-Augmented Generation (RAG) assistant designed to interface directly with a local directory of markdown notes. It parses fractured text, generates semantic vector embeddings, and leverages a local Large Language Model to synthesize summaries and surface hidden connections across working notes, project logs, and journals.
